@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Kiyan Rahmati — Web Developer &amp; Computer Engineering Student</title>
+  <desc id="heroDesc">An animated terminal window running whoami: Kiyan Rahmati, Web Developer and Computer Engineering Student. Mission: turning ideas into working software, one commit at a time.</desc>
+
+  <defs>
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .scan { animation: scan 5.5s linear infinite; }
+      @keyframes scan {
+        0%   { transform: translateY(0); }
+        100% { transform: translateY(480px); }
+      }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.2; }
+      }
+      .r1 { animation: type1 1.0s steps(24, end) 0.35s backwards; }
+      @keyframes type1 {
+        from { width: 0px; }
+        to   { width: 250px; }
+      }
+      .r2 { animation: type2 0.85s steps(28, end) 2.3s backwards; }
+      @keyframes type2 {
+        from { width: 0px; }
+        to   { width: 310px; }
+      }
+      .nameWrap { animation: nameIn 0.55s ease 1.4s backwards; }
+      @keyframes nameIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .fade { animation: fadeIn 0.6s ease backwards; }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+      }
+      .sub  { animation-delay: 1.95s; }
+      .out  { animation-delay: 3.1s; }
+      .tux  { animation-delay: 2.05s; }
+      .g1 { opacity: 0; animation: glitchTop 4.2s steps(1) infinite; }
+      .g2 { opacity: 0; animation: glitchBot 3.6s steps(1) infinite; }
+      @keyframes glitchTop {
+        0%, 86%, 100% { opacity: 0; transform: translate(0, 0); clip-path: inset(0 0 100% 0); }
+        87% { opacity: 0.85; transform: translate(-5px, -2px); clip-path: inset(6% 0 62% 0); }
+        89% { opacity: 0.75; transform: translate(4px, 1px);  clip-path: inset(34% 0 30% 0); }
+        91% { opacity: 0.85; transform: translate(-3px, 2px); clip-path: inset(60% 0 12% 0); }
+        93% { opacity: 0;    transform: translate(0, 0); }
+      }
+      @keyframes glitchBot {
+        0%, 82%, 100% { opacity: 0; transform: translate(0, 0); clip-path: inset(0 0 100% 0); }
+        83% { opacity: 0.8;  transform: translate(5px, 1px);   clip-path: inset(58% 0 14% 0); }
+        85% { opacity: 0.7;  transform: translate(-4px, -2px); clip-path: inset(18% 0 52% 0); }
+        87% { opacity: 0.8;  transform: translate(3px, -1px);  clip-path: inset(74% 0 4% 0); }
+        89% { opacity: 0;    transform: translate(0, 0); }
+      }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink {
+        0%, 49%  { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#00FF9C" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="bgGlow" cx="50%" cy="0%" r="90%">
+      <stop offset="0%"   stop-color="#00FF9C" stop-opacity="0.16"/>
+      <stop offset="55%"  stop-color="#00FF9C" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#00FF9C" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#00FF9C" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111C17"/>
+      <stop offset="1" stop-color="#0B1310"/>
+    </linearGradient>
+
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"   stop-color="#00FF9C" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#1F6F54" stop-opacity="0.4"/>
+      <stop offset="1"   stop-color="#00FF9C" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <filter id="windowGlow" x="-5%" y="-15%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#00FF9C" flood-opacity="0.13"/>
+    </filter>
+
+    <clipPath id="termClip">
+      <rect x="24" y="18" width="1152" height="324" rx="16"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <rect class="r1" x="48" y="78" width="250" height="32"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect class="r2" x="48" y="246" width="310" height="30"/>
+    </clipPath>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="360" fill="#050807"/>
+  <rect width="1200" height="360" fill="url(#bgGlow)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+
+  <!-- terminal window -->
+  <g filter="url(#windowGlow)">
+    <rect x="24" y="18" width="1152" height="324" rx="16" fill="#0A0F0D"/>
+  </g>
+
+  <g clip-path="url(#termClip)">
+    <rect x="24" y="18" width="1152" height="46" fill="url(#titleBar)"/>
+    <line x1="24" y1="64" x2="1176" y2="64" stroke="#1F6F54" stroke-opacity="0.55" stroke-width="1"/>
+
+    <!-- scanline sweep -->
+    <rect class="scan" x="24" y="-96" width="1152" height="96" fill="url(#scanGrad)" opacity="0.07"/>
+
+    <!-- window dots -->
+    <circle cx="54" cy="41" r="6.5" fill="#FF5F56"/>
+    <circle cx="76" cy="41" r="6.5" fill="#FFBD2E"/>
+    <circle class="pulse" cx="98" cy="41" r="6.5" fill="#27C93F"/>
+
+    <!-- window title -->
+    <text x="600" y="45.5" text-anchor="middle" font-size="13" letter-spacing="0.3" fill="#7D8F88">kiyan@ubuntu: ~/profile — bash</text>
+
+    <!-- online indicator -->
+    <circle class="pulse" cx="1085" cy="41.5" r="3.5" fill="#00FF9C"/>
+    <text x="1150" y="46" text-anchor="end" font-size="12" letter-spacing="1.2" font-weight="700" fill="#00FF9C">ONLINE</text>
+
+    <!-- prompt 1: whoami -->
+    <g clip-path="url(#clip1)">
+      <text x="56" y="102" font-size="17" font-weight="600">
+        <tspan fill="#00FF9C">kiyan@ubuntu</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#F0F6FC">whoami</tspan>
+      </text>
+    </g>
+
+    <!-- name with glitch layers -->
+    <g class="nameWrap">
+      <text x="56" y="180" font-size="78" font-weight="800" letter-spacing="1" fill="#00FF9C" opacity="0.55" filter="url(#nameGlow)">KIYAN RAHMATI</text>
+      <g class="g1">
+        <text x="56" y="180" font-size="78" font-weight="800" letter-spacing="1" fill="#00E5FF">KIYAN RAHMATI</text>
+      </g>
+      <g class="g2">
+        <text x="56" y="180" font-size="78" font-weight="800" letter-spacing="1" fill="#FF2E6A">KIYAN RAHMATI</text>
+      </g>
+      <text x="56" y="180" font-size="78" font-weight="800" letter-spacing="1" fill="#F2FFF9">KIYAN RAHMATI</text>
+    </g>
+
+    <!-- subtitle -->
+    <text class="fade sub" x="56" y="216" font-size="21" font-weight="500" fill="#C9D1D9">Web Developer <tspan fill="#00FF9C">·</tspan> Computer Engineering Student</text>
+
+    <!-- prompt 2: mission -->
+    <g clip-path="url(#clip2)">
+      <text x="56" y="264" font-size="17" font-weight="600">
+        <tspan fill="#00FF9C">kiyan@ubuntu</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#F0F6FC">./mission.sh</tspan>
+      </text>
+    </g>
+
+    <g class="fade out">
+      <text x="56" y="296" font-size="19" font-weight="500" fill="#C9D1D9"><tspan fill="#00FF9C">&gt;</tspan> Turning ideas into working software — one commit at a time.</text>
+      <rect class="cursor" x="763" y="279" width="10" height="22" rx="1.5" fill="#00FF9C"/>
+    </g>
+
+    <!-- Tux -->
+    <g class="fade tux" fill="#00FF9C" font-size="12.5" font-weight="600" opacity="0.9">
+      <text x="1018" y="112" xml:space="preserve"><tspan x="1018" y="112">       .--.</tspan><tspan x="1018" dy="14.5">      |o_o |</tspan><tspan x="1018" dy="14.5">      |:_/ |</tspan><tspan x="1018" dy="14.5">     //   \ \</tspan><tspan x="1018" dy="14.5">    (|     | )</tspan><tspan x="1018" dy="14.5">   /'\_   _/`\</tspan><tspan x="1018" dy="14.5">   \___)=(___/</tspan></text>
+      <text x="1082" y="232" text-anchor="middle" font-size="12" font-weight="500" letter-spacing="0.6" fill="#6E7F78">tux@ubuntu</text>
+    </g>
+  </g>
+
+  <!-- frame -->
+  <rect x="24" y="18" width="1152" height="324" rx="16" fill="none" stroke="url(#frameGrad)" stroke-width="1.5"/>
+
+  <!-- corner accents -->
+  <path d="M40 34v-6h6" fill="none" stroke="#00FF9C" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M1160 326v6h-6" fill="none" stroke="#00FF9C" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+</svg>
