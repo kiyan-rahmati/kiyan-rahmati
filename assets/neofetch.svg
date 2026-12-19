@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="nfTitle nfDesc">
+  <title id="nfTitle">neofetch — kiyan@ubuntu</title>
+  <desc id="nfDesc">A neofetch-style terminal panel: OS Ubuntu Linux, Shell bash, Editor VS Code, coding since 2022, Focus Web Development, Learning React, Django and Docker, Mindset: understand over memorize.</desc>
+
+  <defs>
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .r0 { animation: type0 1.0s steps(25, end) 0.3s backwards; }
+      @keyframes type0 {
+        from { width: 0px; }
+        to   { width: 272px; }
+      }
+      .fade { animation: fadeIn 0.65s ease backwards; }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+      }
+      .rise { animation: rise 0.45s ease backwards; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateX(-10px); }
+        to   { opacity: 1; transform: translateX(0); }
+      }
+      .d-logo { animation-delay: 0.75s; }
+      .d1 { animation-delay: 0.95s; }
+      .d2 { animation-delay: 1.1s; }
+      .d3 { animation-delay: 1.25s; }
+      .d4 { animation-delay: 1.4s; }
+      .d5 { animation-delay: 1.55s; }
+      .d6 { animation-delay: 1.7s; }
+      .d7 { animation-delay: 1.85s; }
+      .d-pal { animation-delay: 2.0s; }
+      .d-box { animation-delay: 1.6s; }
+      .d-cap { animation-delay: 2.15s; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.25; }
+      }
+      .p1 { animation-delay: 0s; }
+      .p2 { animation-delay: 0.35s; }
+      .p3 { animation-delay: 0.7s; }
+      .p4 { animation-delay: 1.05s; }
+      .p5 { animation-delay: 1.4s; }
+    </style>
+
+    <pattern id="nfGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#00FF9C" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="nfGlow" cx="18%" cy="20%" r="85%">
+      <stop offset="0%"   stop-color="#E95420" stop-opacity="0.10"/>
+      <stop offset="45%"  stop-color="#00FF9C" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nfFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"   stop-color="#00FF9C" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#1F6F54" stop-opacity="0.4"/>
+      <stop offset="1"   stop-color="#00FF9C" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="nfPanel">
+      <rect x="10" y="8" width="1180" height="340" rx="16"/>
+    </clipPath>
+    <clipPath id="nfClip">
+      <rect class="r0" x="36" y="32" width="272" height="30"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="356" fill="#050807"/>
+  <rect width="1200" height="356" fill="url(#nfGlow)"/>
+  <rect width="1200" height="356" fill="url(#nfGrid)"/>
+  <rect x="10" y="8" width="1180" height="340" rx="16" fill="#0A0F0D" fill-opacity="0.92"/>
+
+  <!-- prompt -->
+  <g clip-path="url(#nfClip)">
+    <text x="46" y="52" font-size="17" font-weight="600">
+      <tspan fill="#00FF9C">kiyan@ubuntu</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#F0F6FC">neofetch</tspan>
+    </text>
+  </g>
+
+  <!-- Ubuntu ASCII logo -->
+  <g class="fade d-logo" fill="#E95420" fill-opacity="0.92" font-size="10.5" font-weight="700">
+    <text xml:space="preserve">
+      <tspan x="70" y="94">            .-/+oossssoo+/-.</tspan>
+      <tspan x="70" dy="12.6">        `:+ssssssssssssssssss+:`</tspan>
+      <tspan x="70" dy="12.6">      -+ssssssssssssssssssyyssss+-</tspan>
+      <tspan x="70" dy="12.6">    .ossssssssssssssssssdMMMNysssso.</tspan>
+      <tspan x="70" dy="12.6">   /ssssssssssshdmmNNmmyNMMMMhssssss/</tspan>
+      <tspan x="70" dy="12.6">  +ssssssssshmydMMMMMMMNddddyssssssss+</tspan>
+      <tspan x="70" dy="12.6"> /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/</tspan>
+      <tspan x="70" dy="12.6">.ssssssssdMMMNhsssssssssshNMMMdssssssss.</tspan>
+      <tspan x="70" dy="12.6">+sssshhhyNMMNyssssssssssssyNMMMysssssss+</tspan>
+      <tspan x="70" dy="12.6">ossyNMMMNyMMhsssssssssssssshmmmhssssssso</tspan>
+      <tspan x="70" dy="12.6">ossyNMMMNyMMhsssssssssssssshmmmhssssssso</tspan>
+      <tspan x="70" dy="12.6">+sssshhhyNMMNyssssssssssssyNMMMysssssss+</tspan>
+      <tspan x="70" dy="12.6">.ssssssssdMMMNhsssssssssshNMMMdssssssss.</tspan>
+      <tspan x="70" dy="12.6"> /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/</tspan>
+      <tspan x="70" dy="12.6">  +sssssssssdmydMMMMMMMMddddyssssssss+</tspan>
+      <tspan x="70" dy="12.6">   /ssssssssssshdmNNNNmyNMMMMhssssss/</tspan>
+      <tspan x="70" dy="12.6">    .ossssssssssssssssssdMMMNysssso.</tspan>
+      <tspan x="70" dy="12.6">      -+sssssssssssssssssyyyssss+-</tspan>
+      <tspan x="70" dy="12.6">        `:+ssssssssssssssssss+:`</tspan>
+      <tspan x="70" dy="12.6">            .-/+oossssoo+/-.</tspan>
+    </text>
+  </g>
+
+  <!-- user@host header -->
+  <text class="fade" style="animation-delay:0.85s" x="430" y="96" font-size="22" font-weight="700" fill="#00FF9C">kiyan<tspan fill="#C9D1D9">@</tspan>ubuntu</text>
+  <text class="fade" style="animation-delay:0.85s" x="430" y="121" font-size="20" font-weight="600" letter-spacing="1.5" fill="#1F6F54">-------------</text>
+
+  <!-- info rows -->
+  <g font-size="20" font-weight="500">
+    <text class="rise d1" x="430" y="154"><tspan fill="#00FF9C" font-weight="700">OS</tspan><tspan x="560" fill="#E6EDF3">Ubuntu Linux</tspan></text>
+    <text class="rise d2" x="430" y="178"><tspan fill="#00FF9C" font-weight="700">Shell</tspan><tspan x="560" fill="#E6EDF3">bash</tspan></text>
+    <text class="rise d3" x="430" y="202"><tspan fill="#00FF9C" font-weight="700">Editor</tspan><tspan x="560" fill="#E6EDF3">VS Code</tspan></text>
+    <text class="rise d4" x="430" y="226"><tspan fill="#00FF9C" font-weight="700">Uptime</tspan><tspan x="560" fill="#E6EDF3">coding since 2022</tspan></text>
+    <text class="rise d5" x="430" y="250"><tspan fill="#00FF9C" font-weight="700">Focus</tspan><tspan x="560" fill="#E6EDF3">Web Development</tspan></text>
+    <text class="rise d6" x="430" y="274"><tspan fill="#00FF9C" font-weight="700">Learning</tspan><tspan x="560" fill="#E6EDF3">React · Django · Docker</tspan></text>
+    <text class="rise d7" x="430" y="298"><tspan fill="#00FF9C" font-weight="700">Mindset</tspan><tspan x="560" fill="#E6EDF3">understand &gt; memorize</tspan></text>
+  </g>
+
+  <!-- terminal palette -->
+  <g class="fade d-pal">
+    <rect x="430" y="314" width="26" height="14" rx="3" fill="#1E2320" stroke="#2E8B6A" stroke-width="0.8"/>
+    <rect x="461" y="314" width="26" height="14" rx="3" fill="#FF5F56"/>
+    <rect x="492" y="314" width="26" height="14" rx="3" fill="#39D353"/>
+    <rect x="523" y="314" width="26" height="14" rx="3" fill="#FFBD2E"/>
+    <rect x="554" y="314" width="26" height="14" rx="3" fill="#58A6FF"/>
+    <rect x="585" y="314" width="26" height="14" rx="3" fill="#BC8CFF"/>
+    <rect x="616" y="314" width="26" height="14" rx="3" fill="#39C5CF"/>
+    <rect x="647" y="314" width="26" height="14" rx="3" fill="#E6EDF3"/>
+  </g>
+
+  <!-- processes box -->
+  <g class="fade d-box" font-size="13.5" font-weight="600">
+    <text x="956" y="150" fill="#2E8B6A">+--[ processes ]--+</text>
+    <text x="956" y="169"><tspan fill="#2E8B6A">| </tspan><tspan class="pulse p1" fill="#00FF9C">&gt;</tspan><tspan fill="#C9D1D9"> build.sh      </tspan><tspan fill="#2E8B6A">|</tspan></text>
+    <text x="956" y="188"><tspan fill="#2E8B6A">| </tspan><tspan class="pulse p2" fill="#00FF9C">&gt;</tspan><tspan fill="#C9D1D9"> learn.sh      </tspan><tspan fill="#2E8B6A">|</tspan></text>
+    <text x="956" y="207"><tspan fill="#2E8B6A">| </tspan><tspan class="pulse p3" fill="#00FF9C">&gt;</tspan><tspan fill="#C9D1D9"> debug.sh      </tspan><tspan fill="#2E8B6A">|</tspan></text>
+    <text x="956" y="226"><tspan fill="#2E8B6A">| </tspan><tspan class="pulse p4" fill="#00FF9C">&gt;</tspan><tspan fill="#C9D1D9"> ship.sh       </tspan><tspan fill="#2E8B6A">|</tspan></text>
+    <text x="956" y="245"><tspan fill="#2E8B6A">| </tspan><tspan class="pulse p5" fill="#00FF9C">&gt;</tspan><tspan fill="#C9D1D9"> coffee.sh     </tspan><tspan fill="#2E8B6A">|</tspan></text>
+    <text x="956" y="264" fill="#2E8B6A">+-----------------+</text>
+    <text class="fade d-cap" x="956" y="288" font-size="12" font-weight="500" fill="#6E7F78">5 running · 0 zombies</text>
+  </g>
+
+  <rect x="10" y="8" width="1180" height="340" rx="16" fill="none" stroke="url(#nfFrame)" stroke-width="1.2"/>
+</svg>
